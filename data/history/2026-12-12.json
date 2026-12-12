@@ -1,47 +1,63 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T00:17:12.288232+00:00",
+  "generated_at": "2026-12-12T22:57:56.154662+00:00",
   "summary": {
-    "average_score": 0.242,
-    "covered": 43,
-    "dropped_irrelevant": 911,
+    "average_score": 0.239,
+    "covered": 60,
+    "dropped_irrelevant": 1537,
     "locale_totals": {
       "en": 121,
-      "en-AU": 6,
-      "en-GB": 11,
-      "en-IN": 156,
-      "en-SG": 47,
-      "en-US": 74,
-      "es-419": 15,
-      "pt-BR": 10
+      "en-AU": 11,
+      "en-GB": 17,
+      "en-IN": 148,
+      "en-SG": 64,
+      "en-US": 147,
+      "es-419": 33,
+      "pt-BR": 17
     },
     "negative": 2,
-    "neutral": 10,
-    "no_coverage": 50,
-    "positive": 31,
+    "neutral": 14,
+    "no_coverage": 33,
+    "positive": 44,
     "region_average": {
-      "Australia": 0.383,
-      "EU": 0.101,
-      "GCC": 0.0,
-      "India": 0.285,
-      "LatAm": 0.235,
-      "Other": 0.32,
-      "SE Asia": 0.187,
-      "US": 0.318
+      "Australia": 0.276,
+      "EU": 0.077,
+      "GCC": 0.184,
+      "India": 0.312,
+      "LatAm": 0.191,
+      "Other": 0.106,
+      "SE Asia": 0.319,
+      "US": 0.268
     },
     "source_totals": {
       "hn": 121,
-      "news": 319
+      "news": 437
     },
     "tier_totals": {
-      "1": 65,
-      "2": 367,
-      "3": 8
+      "1": 64,
+      "2": 485,
+      "3": 9
     },
-    "total_clusters": 304,
-    "total_mentions": 440
+    "total_clusters": 402,
+    "total_mentions": 558
   },
   "companies": {
+    "Stockbit": {
+      "score": 0.844,
+      "count": 1,
+      "pos": 1,
+      "neu": 0,
+      "neg": 0,
+      "engagement": 0
+    },
+    "Deccan AI": {
+      "score": 0.8,
+      "count": 1,
+      "pos": 1,
+      "neu": 0,
+      "neg": 0,
+      "engagement": 0
+    },
     "Mevo": {
       "score": 0.8,
       "count": 1,
@@ -50,18 +66,10 @@
       "neg": 0,
       "engagement": 0
     },
-    "Wayflyer": {
-      "score": 0.749,
-      "count": 2,
-      "pos": 2,
-      "neu": 0,
-      "neg": 0,
-      "engagement": 2
-    },
     "Beauty Haul": {
-      "score": 0.657,
-      "count": 18,
-      "pos": 17,
+      "score": 0.674,
+      "count": 19,
+      "pos": 18,
       "neu": 1,
       "neg": 0,
       "engagement": 0
@@ -74,22 +82,6 @@
       "neg": 0,
       "engagement": 92
     },
-    "Deccan AI": {
-      "score": 0.611,
-      "count": 2,
-      "pos": 2,
-      "neu": 0,
-      "neg": 0,
-      "engagement": 0
-    },
-    "Bilt": {
-      "score": 0.61,
-      "count": 2,
-      "pos": 2,
-      "neu": 0,
-      "neg": 0,
-      "engagement": 5
-    },
     "FiberSense": {
       "score": 0.568,
       "count": 3,
@@ -97,6 +89,22 @@
       "neu": 0,
       "neg": 0,
       "engagement": 0
+    },
+    "Bilt": {
+      "score": 0.559,
+      "count": 32,
+      "pos": 28,
+      "neu": 4,
+      "neg": 0,
+      "engagement": 5
+    },
+    "Wayflyer": {
+      "score": 0.558,
+      "count": 4,
+      "pos": 4,
+      "neu": 0,
+      "neg": 0,
+      "engagement": 2
     },
     "Spotdraft": {
       "score": 0.533,
@@ -123,9 +131,17 @@
       "engagement": 0
     },
     "Fundamental Research Labs": {
-      "score": 0.44,
-      "count": 2,
-      "pos": 2,
+      "score": 0.459,
+      "count": 1,
+      "pos": 1,
+      "neu": 0,
+      "neg": 0,
+      "engagement": 0
+    },
+    "Mensa Brands": {
+      "score": 0.454,
+      "count": 3,
+      "pos": 3,
       "neu": 0,
       "neg": 0,
       "engagement": 0
@@ -138,6 +154,14 @@
       "neg": 1,
       "engagement": 0
     },
+    "Moove": {
+      "score": 0.4,
+      "count": 2,
+      "pos": 1,
+      "neu": 1,
+      "neg": 0,
+      "engagement": 0
+    },
     "Neara": {
       "score": 0.396,
       "count": 3,
@@ -146,21 +170,13 @@
       "neg": 0,
       "engagement": 0
     },
-    "Mensa Brands": {
-      "score": 0.379,
-      "count": 4,
-      "pos": 4,
-      "neu": 0,
-      "neg": 0,
-      "engagement": 0
-    },
-    "Bykea": {
+    "Qureos": {
       "score": 0.361,
       "count": 1,
       "pos": 1,
       "neu": 0,
       "neg": 0,
-      "engagement": 1
+      "engagement": 0
     },
     "Emergent": {
       "score": 0.323,
@@ -170,16 +186,56 @@
       "neg": 0,
       "engagement": 0
     },
+    "Chocolate": {
+      "score": 0.316,
+      "count": 7,
+      "pos": 4,
+      "neu": 3,
+      "neg": 0,
+      "engagement": 0
+    },
+    "Tonik": {
+      "score": 0.314,
+      "count": 5,
+      "pos": 3,
+      "neu": 2,
+      "neg": 0,
+      "engagement": 0
+    },
+    "Endowus": {
+      "score": 0.286,
+      "count": 4,
+      "pos": 3,
+      "neu": 1,
+      "neg": 0,
+      "engagement": 0
+    },
+    "DeHaat": {
+      "score": 0.281,
+      "count": 3,
+      "pos": 1,
+      "neu": 2,
+      "neg": 0,
+      "engagement": 0
+    },
     "Meesho": {
-      "score": 0.279,
-      "count": 13,
+      "score": 0.268,
+      "count": 14,
       "pos": 7,
-      "neu": 5,
+      "neu": 6,
       "neg": 1,
       "engagement": 11
     },
+    "Azos": {
+      "score": 0.267,
+      "count": 3,
+      "pos": 1,
+      "neu": 2,
+      "neg": 0,
+      "engagement": 0
+    },
     "SILQ": {
-      "score": 0.279,
+      "score": 0.26,
       "count": 6,
       "pos": 3,
       "neu": 3,
@@ -194,6 +250,22 @@
       "neg": 1,
       "engagement": 0
     },
+    "GrowXCD": {
+      "score": 0.25,
+      "count": 1,
+      "pos": 1,
+      "neu": 0,
+      "neg": 0,
+      "engagement": 0
+    },
+    "Urban Company": {
+      "score": 0.246,
+      "count": 5,
+      "pos": 3,
+      "neu": 1,
+      "neg": 1,
+      "engagement": 4
+    },
     "CuspAI": {
       "score": 0.219,
       "count": 12,
@@ -202,11 +274,19 @@
       "neg": 0,
       "engagement": 0
     },
-    "DeHaat": {
-      "score": 0.211,
-      "count": 4,
+    "Rain": {
+      "score": 0.21,
+      "count": 2,
       "pos": 1,
-      "neu": 3,
+      "neu": 1,
+      "neg": 0,
+      "engagement": 0
+    },
+    "Sandbox": {
+      "score": 0.21,
+      "count": 2,
+      "pos": 1,
+      "neu": 1,
       "neg": 0,
       "engagement": 0
     },
@@ -218,6 +298,22 @@
       "neg": 1,
       "engagement": 5
     },
+    "Incognia": {
+      "score": 0.201,
+      "count": 2,
+      "pos": 1,
+      "neu": 1,
+      "neg": 0,
+      "engagement": 0
+    },
+    "Thndr": {
+      "score": 0.191,
+      "count": 8,
+      "pos": 5,
+      "neu": 3,
+      "neg": 0,
+      "engagement": 0
+    },
     "Plerion": {
       "score": 0.184,
       "count": 7,
@@ -227,20 +323,12 @@
       "engagement": 595
     },
     "Platzi": {
-      "score": 0.171,
-      "count": 21,
-      "pos": 6,
-      "neu": 15,
+      "score": 0.174,
+      "count": 24,
+      "pos": 8,
+      "neu": 16,
       "neg": 0,
       "engagement": 619
-    },
-    "ElasticRun": {
-      "score": 0.154,
-      "count": 5,
-      "pos": 3,
-      "neu": 1,
-      "neg": 1,
-      "engagement": 5
     },
     "Corti": {
       "score": 0.134,
@@ -249,6 +337,14 @@
       "neu": 2,
       "neg": 0,
       "engagement": 4
+    },
+    "ElasticRun": {
+      "score": 0.131,
+      "count": 4,
+      "pos": 2,
+      "neu": 1,
+      "neg": 1,
+      "engagement": 5
     },
     "Virgio": {
       "score": 0.123,
@@ -266,6 +362,14 @@
       "neg": 1,
       "engagement": 0
     },
+    "BandLab": {
+      "score": 0.116,
+      "count": 12,
+      "pos": 3,
+      "neu": 9,
+      "neg": 0,
+      "engagement": 88
+    },
     "Taktile": {
       "score": 0.108,
       "count": 15,
@@ -274,13 +378,13 @@
       "neg": 3,
       "engagement": 49
     },
-    "BandLab": {
-      "score": 0.088,
-      "count": 11,
-      "pos": 2,
-      "neu": 9,
-      "neg": 0,
-      "engagement": 88
+    "Every Company": {
+      "score": 0.106,
+      "count": 6,
+      "pos": 3,
+      "neu": 2,
+      "neg": 1,
+      "engagement": 0
     },
     "DappRadar": {
       "score": 0.063,
@@ -290,13 +394,21 @@
       "neg": 0,
       "engagement": 19
     },
-    "Urban Company": {
-      "score": 0.047,
-      "count": 5,
-      "pos": 2,
+    "Klar": {
+      "score": 0.042,
+      "count": 13,
+      "pos": 1,
+      "neu": 12,
+      "neg": 0,
+      "engagement": 0
+    },
+    "Iniciador": {
+      "score": 0.038,
+      "count": 2,
+      "pos": 1,
       "neu": 1,
-      "neg": 2,
-      "engagement": 4
+      "neg": 0,
+      "engagement": 0
     },
     "watchTowr": {
       "score": 0.002,
@@ -338,14 +450,6 @@
       "neg": 0,
       "engagement": 0
     },
-    "Azos": {
-      "score": 0.0,
-      "count": 0,
-      "pos": 0,
-      "neu": 0,
-      "neg": 0,
-      "engagement": 0
-    },
     "BeConfident": {
       "score": 0.0,
       "count": 0,
@@ -363,14 +467,6 @@
       "engagement": 0
     },
     "Brainfish": {
-      "score": 0.0,
-      "count": 0,
-      "pos": 0,
-      "neu": 0,
-      "neg": 0,
-      "engagement": 0
-    },
-    "Chocolate": {
       "score": 0.0,
       "count": 0,
       "pos": 0,
@@ -410,55 +506,7 @@
       "neg": 0,
       "engagement": 0
     },
-    "Endowus": {
-      "score": 0.0,
-      "count": 0,
-      "pos": 0,
-      "neu": 0,
-      "neg": 0,
-      "engagement": 0
-    },
-    "Every Company": {
-      "score": 0.0,
-      "count": 0,
-      "pos": 0,
-      "neu": 0,
-      "neg": 0,
-      "engagement": 0
-    },
     "Flexion": {
-      "score": 0.0,
-      "count": 0,
-      "pos": 0,
-      "neu": 0,
-      "neg": 0,
-      "engagement": 0
-    },
-    "GrowXCD": {
-      "score": 0.0,
-      "count": 0,
-      "pos": 0,
-      "neu": 0,
-      "neg": 0,
-      "engagement": 0
-    },
-    "Immutable": {
-      "score": 0.0,
-      "count": 0,
-      "pos": 0,
-      "neu": 0,
-      "neg": 0,
-      "engagement": 0
-    },
-    "Incognia": {
-      "score": 0.0,
-      "count": 0,
-      "pos": 0,
-      "neu": 0,
-      "neg": 0,
-      "engagement": 0
-    },
-    "Iniciador": {
       "score": 0.0,
       "count": 0,
       "pos": 0,
@@ -475,14 +523,6 @@
       "engagement": 0
     },
     "Kismet": {
-      "score": 0.0,
-      "count": 0,
-      "pos": 0,
-      "neu": 0,
-      "neg": 0,
-      "engagement": 0
-    },
-    "Klar": {
       "score": 0.0,
       "count": 0,
       "pos": 0,
@@ -546,14 +586,6 @@
       "neg": 0,
       "engagement": 0
     },
-    "Moove": {
-      "score": 0.0,
-      "count": 0,
-      "pos": 0,
-      "neu": 0,
-      "neg": 0,
-      "engagement": 0
-    },
     "Neuralace": {
       "score": 0.0,
       "count": 0,
@@ -586,31 +618,7 @@
       "neg": 0,
       "engagement": 0
     },
-    "Qureos": {
-      "score": 0.0,
-      "count": 0,
-      "pos": 0,
-      "neu": 0,
-      "neg": 0,
-      "engagement": 0
-    },
-    "Rain": {
-      "score": 0.0,
-      "count": 0,
-      "pos": 0,
-      "neu": 0,
-      "neg": 0,
-      "engagement": 0
-    },
     "Recur": {
-      "score": 0.0,
-      "count": 0,
-      "pos": 0,
-      "neu": 0,
-      "neg": 0,
-      "engagement": 0
-    },
-    "Sandbox": {
       "score": 0.0,
       "count": 0,
       "pos": 0,
@@ -642,31 +650,7 @@
       "neg": 0,
       "engagement": 0
     },
-    "Stockbit": {
-      "score": 0.0,
-      "count": 0,
-      "pos": 0,
-      "neu": 0,
-      "neg": 0,
-      "engagement": 0
-    },
-    "Thndr": {
-      "score": 0.0,
-      "count": 0,
-      "pos": 0,
-      "neu": 0,
-      "neg": 0,
-      "engagement": 0
-    },
     "Tierra": {
-      "score": 0.0,
-      "count": 0,
-      "pos": 0,
-      "neu": 0,
-      "neg": 0,
-      "engagement": 0
-    },
-    "Tonik": {
       "score": 0.0,
       "count": 0,
       "pos": 0,
@@ -676,9 +660,9 @@
     },
     "Treinta": {
       "score": 0.0,
-      "count": 0,
+      "count": 1,
       "pos": 0,
-      "neu": 0,
+      "neu": 1,
       "neg": 0,
       "engagement": 0
     },
@@ -769,6 +753,22 @@
       "neu": 12,
       "neg": 4,
       "engagement": 0
+    },
+    "Immutable": {
+      "score": -0.044,
+      "count": 4,
+      "pos": 0,
+      "neu": 3,
+      "neg": 1,
+      "engagement": 0
+    },
+    "Bykea": {
+      "score": -0.049,
+      "count": 2,
+      "pos": 1,
+      "neu": 0,
+      "neg": 1,
+      "engagement": 1
     },
     "PromptArmor": {
       "score": -0.085,
